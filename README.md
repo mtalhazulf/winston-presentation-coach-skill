@@ -1,6 +1,3 @@
-
-Copy
-
 # winston-presentation-coach
  
 > An installable Claude Skill that turns any topic and audience into a Winston-grade presentation, applying Patrick Winston's MIT "How to Speak" framework end-to-end.
